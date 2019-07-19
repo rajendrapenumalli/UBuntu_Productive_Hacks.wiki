@@ -16,3 +16,11 @@ $ xdg-open Music
 
 ### Power Off Laptop
 $ sudo power off
+
+$ shutdown -h (time in minutes)
+
+$ TZ=IST date
+
+$ TZ=PST date
+
+$ TZ=CST date
