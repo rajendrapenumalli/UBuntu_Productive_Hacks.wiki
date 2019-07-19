@@ -24,3 +24,14 @@ $ TZ=IST date
 $ TZ=PST date
 
 $ TZ=CST date
+
+
+### Important Commands
+
+$ df -h
+
+$ zip Files.zip Check.txt Test.txt Output.txt
+
+$ unzip Files.zip
+
+
