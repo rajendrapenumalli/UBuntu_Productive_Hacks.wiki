@@ -13,3 +13,6 @@ $ xdg-open Downloads
 $ xdg-open Documents
 
 $ xdg-open Music
+
+### Power Off Laptop
+$ sudo power off
