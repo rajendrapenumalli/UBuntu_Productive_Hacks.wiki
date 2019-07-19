@@ -34,6 +34,10 @@ $ zip Files.zip Check.txt Test.txt Output.txt
 
 $ unzip Files.zip
 
+### To out put on screen and write into file
+
+$ mycoolapp arg1 arg2 input.file | tee my.log
+
 
 #### References:
 *  https://vitux.com/40-most-used-ubuntu-commands/
