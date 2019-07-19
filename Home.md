@@ -39,6 +39,29 @@ $ unzip Files.zip
 $ mycoolapp arg1 arg2 input.file | tee my.log
 
 
+### Creating Command Alias
+
+* Step-1: Edit bashrc file
+
+  $ vim ~/.bashrc
+
+
+* Step-2: Go to the end of the file. and Add the alias command
+
+   alias aliasname='commands'
+
+
+* Step-3: write and quit
+
+  :wq
+
+* Step-4: Install the .bashrc.
+
+  $ source ~/.bashrc
+ 
+
+
+
 #### References:
 *  https://vitux.com/40-most-used-ubuntu-commands/
 
