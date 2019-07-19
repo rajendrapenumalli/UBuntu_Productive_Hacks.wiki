@@ -8,6 +8,8 @@ $ xdg-open /dir-path
 
 ### To open Folders
 
+$ xdg-open https://www.google.com/
+
 $ xdg-open Downloads
 
 $ xdg-open Documents
