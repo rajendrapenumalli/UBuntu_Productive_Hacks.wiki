@@ -12,4 +12,5 @@
 * terminator
 * visual studio code
 * vlc player
+* nautilus
 * wireshark
