@@ -11,3 +11,4 @@
 * skype
 * terminator
 * visual studio code
+* vlc player
