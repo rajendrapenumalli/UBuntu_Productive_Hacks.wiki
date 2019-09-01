@@ -10,3 +10,4 @@
 * Sublime text
 * skype
 * terminator
+* visual studio code
